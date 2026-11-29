@@ -2,8 +2,20 @@
 "site": "WEEKLY EQUITY DESK",
 "subtitle": "미국주식 주간 리포트 · 기업가치 · 성장성 · 횡보",
 "next_pick": "발굴 중",
-"next_publish": "2026-11-29 22:30 KST",
+"next_publish": "2026-12-06 22:30 KST",
 "reports": [
+{
+"no": 31,
+"ticker": "PEP",
+"company": "PepsiCo, Inc.",
+"date": "2026-11-29",
+"file": "PEP_2026-11-29.html",
+"price": "$140.21",
+"tldr": "10/8(목) 3Q26 실적 — 매출 $25.27B(+5.6%YoY)·Core EPS $2.34(컨센서스 상회)·GAAP EPS $2.23(+17%)로 비트, 순매출·유기적성장 가이던스는 상향(각 ~6%·~3%)했으나 Core 고정환율 EPS 성장 가이던스는 4~6%→1~2%로 대폭 하향(2연속 하향) · 인터내셔널 유기적성장 +8%(22개 분기 연속)·북미 마진은 CFO Schmitt가 4Q까지 압박 지속 전망 언급 · 11/17 Bernstein SocGen 등급 하향(Market Perform→Underperform, PT $131→$128)에 10/7 52주 신저가($123.47) 경신 후 $135~150권 재다지기 · Elliott Management發 美 SKU 20%축소·공장 3곳 폐쇄·연말 북미 공급망 재편안 예고, 배당 53년 연속 인상(분기 $1.48, 수익률 약 4.2%)",
+"value": "완만한 저평가(포워드 데이터 부족)",
+"growth": "국제 호조 vs 북미 마진·가이던스 2연속 하향 논쟁",
+"trend": "52주 신저가 후 박스권 재형성"
+},
 {
 "no": 30,
 "ticker": "YETI",
